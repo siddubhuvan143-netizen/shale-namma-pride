@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F0F4C3">
+
+    <TextView
+        android:id="@+id/tvWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/welcome"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#33691E"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnMealUpdates"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/meal_updates"
+        android:backgroundTint="#8BC34A"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnAddAchievements"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/achievements"
+        android:backgroundTint="#DCE775"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnViewGallery"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/gallery"
+        android:backgroundTint="#AED581"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnFeedback"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/feedback"
+        android:backgroundTint="#C5E1A5"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnSwitchLanguage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/switch_language"
+        android:layout_gravity="center_horizontal"
+        style="@style/Widget.Material3.Button.TextButton"/>
+
+</LinearLayout>

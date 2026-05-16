@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Shale-Namma Pride</string>
+    <string name="welcome">Welcome</string>
+    <string name="meal_updates">Daily Meal Updates</string>
+    <string name="achievements">Student Stars</string>
+    <string name="gallery">Facility Tour</string>
+    <string name="feedback">Feedback Box</string>
+    <string name="switch_language">Change Language</string>
+    <string name="upload">Upload</string>
+    <string name="save">Save</string>
+    <string name="submit">Submit</string>
+    <string name="anonymous">Submit Anonymously</string>
+    <string name="student_name">Student Name</string>
+    <string name="achievement_details">Achievement Details</string>
+    <string name="meal_menu">Meal Menu</string>
+    <string name="feedback_hint">Enter your feedback here…</string>
+</resources>

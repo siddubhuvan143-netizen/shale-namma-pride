@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">ಶಾಲೆ-ನಮ್ಮ ಹೆಮ್ಮೆ</string>
+    <string name="welcome">ಸುಸ್ವಾಗತ</string>
+    <string name="meal_updates">ದೈನಂದಿನ ಊಟದ ನವೀಕರಣಗಳು</string>
+    <string name="achievements">ವಿದ್ಯಾರ್ಥಿ ಸಾಧನೆಗಳು</string>
+    <string name="gallery">ಶಾಲಾ ಸೌಲಭ್ಯಗಳು</string>
+    <string name="feedback">ಅಭಿಪ್ರಾಯ ಪೆಟ್ಟಿಗೆ</string>
+    <string name="switch_language">ಭಾಷೆ ಬದಲಾಯಿಸಿ</string>
+    <string name="upload">ಅಪ್‌ಲೋಡ್ ಮಾಡಿ</string>
+    <string name="save">ಉಳಿಸಿ</string>
+    <string name="submit">ಸಲ್ಲಿಸಿ</string>
+    <string name="anonymous">ಅನಾಮಧೇಯವಾಗಿ ಸಲ್ಲಿಸಿ</string>
+    <string name="student_name">ವಿದ್ಯಾರ್ಥಿಯ ಹೆಸರು</string>
+    <string name="achievement_details">ಸಾಧನೆಯ ವಿವರಗಳು</string>
+    <string name="meal_menu">ಊಟದ ಮೆನು</string>
+    <string name="feedback_hint">ನಿಮ್ಮ ಅಭಿಪ್ರಾಯವನ್ನು ಇಲ್ಲಿ ನಮೂದಿಸಿ…</string>
+</resources>
